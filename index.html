@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЛР №8: верстка сайту Engineers за зразком (варіант 27)">
+  <meta name="keywords" content="HTML5, CSS3, адаптивний дизайн, верстка за зразком">
+  <title>Тихенко М.Р., ІМ-42, ЛР №8, варіант 117 (макет №27)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#"><span class="mark"></span>ENGINEERS</a>
+      <div class="contact"><span class="ic">&#9906;</span><p><b>San Francisco</b><br>Mountain View, Fake st., CA</p></div>
+      <div class="contact"><span class="ic">&#9990;</span><p><b>000 209 392 312</b><br>Toll free</p></div>
+      <div class="contact"><span class="ic">&#9993;</span><p><b>info@gmail.com</b><br>Gournadi, 1230 Barisal</p></div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <ul class="wrap">
+      <li><a href="#" class="active">Home</a></li><li><a href="#about">About us</a></li>
+      <li><a href="#projects">Our projects</a></li><li><a href="#">Testimonials</a></li>
+      <li><a href="#">Blog</a></li><li><a href="#quote">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <button class="arrow left" aria-label="Назад">&larr;</button>
+    <h1>We Are <b>Leading</b> Industry of Engineers</h1>
+    <button class="arrow right" aria-label="Вперед">&rarr;</button>
+    <div class="dots"><i class="on"></i><i></i></div>
+  </section>
+
+  <section class="what wrap" id="about">
+    <p class="eyebrow">What we do</p>
+    <h2>We Are <b>Leading Industry</b> of<br>Engineering. We Love What We Do</h2>
+    <div class="cards">
+      <article><span class="n">01</span><img src="img/i1.svg" alt=""><h3>Professional Team</h3><p>Gravida sodales condimentum pellen tesq accumsan orci quam sagittis sapie</p></article>
+      <article><span class="n">02</span><img src="img/i2.svg" alt=""><h3>Great Ideas</h3><p>Gravida sodales condimentum pellen tesq accumsan orci quam sagittis sapie</p></article>
+      <article><span class="n">03</span><img src="img/i3.svg" alt=""><h3>Quality Building</h3><p>Gravida sodales condimentum pellen tesq accumsan orci quam sagittis sapie</p></article>
+      <article><span class="n">04</span><img src="img/i4.svg" alt=""><h3>Quality Works</h3><p>Gravida sodales condimentum pellen tesq accumsan orci quam sagittis sapie</p></article>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap why-in">
+      <img src="img/why.jpg" alt="Інженери за кресленням">
+      <div class="why-text">
+        <p class="eyebrow">Why choose us</p>
+        <h2>More than <b>50 year experience</b> in industry</h2>
+        <p class="muted">Reprehenderit, odio laboriosam? Blanditiis quae ullam illum minima nostrum perspiciatis error consequatur odit nulla.</p>
+        <ul>
+          <li><img src="img/i3.svg" alt=""><span><b>Expert in Builings</b><br>Lorem ipsum dolor sit amet.</span></li>
+          <li><img src="img/i2.svg" alt=""><span><b>Modern Design</b><br>Lorem ipsum dolor sit amet.</span></li>
+          <li><img src="img/i4.svg" alt=""><span><b>Leading In Floor Planning</b><br>Lorem ipsum dolor sit amet.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote wrap" id="quote">
+    <img class="person" src="img/person.jpg" alt="Інженер у касці">
+    <form class="qform" onsubmit="return false">
+      <p class="eyebrow">Get a quote</p>
+      <h2>Request A <b>Quote</b></h2>
+      <div class="fields">
+        <input placeholder="Your name*"><input placeholder="Phone number">
+        <input placeholder="Your email*"><input placeholder="Subject">
+        <textarea placeholder="Message*" rows="4"></textarea>
+      </div>
+      <button class="send">Send message</button>
+    </form>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <p class="eyebrow">Our projects</p>
+      <h2>Explore Our <b>Recent Projects</b></h2>
+      <div class="slider">
+        <button class="arrow left" aria-label="Назад">&larr;</button>
+        <img src="img/project1.jpg" alt="Проєкт 1">
+        <img src="img/project2.jpg" alt="Проєкт 2">
+        <img src="img/project3.jpg" alt="Проєкт 3">
+        <button class="arrow right" aria-label="Вперед">&rarr;</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
